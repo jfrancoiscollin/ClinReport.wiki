@@ -1,21 +1,3 @@
----
-title: "ClinReport Vignette, Welcome!"
-author: "Jean-Francois COLLIN"
-date: "`r Sys.Date()`"
-output: rmarkdown::html_vignette
-vignette: >
-  %\VignetteIndexEntry{ClinReport Vignette}
-  %\VignetteEngine{knitr::rmarkdown}
-  %\VignetteEncoding{UTF-8}
----
-
-```{r setup, include = FALSE}
-knitr::opts_chunk$set(
-  collapse = TRUE,
-  comment = "#>"
-)
-```
-
 # A simple example
 
 Start by loading all usual libraries.
